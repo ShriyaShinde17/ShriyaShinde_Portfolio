@@ -1,0 +1,151 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+html{scroll-behavior:smooth;}
+
+body{
+color:#333;
+background:linear-gradient(135deg,#eef2f3,#d9e7ff);
+min-height:100vh;
+}
+
+/* NAVBAR */
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 10%;
+background:rgba(255,255,255,0.8);
+backdrop-filter:blur(8px);
+box-shadow:0 4px 15px rgba(0,0,0,0.08);
+
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav a{
+text-decoration:none;
+color:#333;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#4a6cf7;
+}
+
+/* HERO SECTION */
+.hero{
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(135deg,#667eea,#764ba2);
+color:white;
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:10px;
+}
+
+.hero span{
+color:#ffeaa7;
+}
+
+.btn{
+margin-top:25px;
+padding:12px 28px;
+background:white;
+color:#333;
+text-decoration:none;
+border-radius:30px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+box-shadow:0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* SECTIONS */
+section{
+padding:70px 10%;
+text-align:center;
+}
+
+h2{
+font-size:30px;
+margin-bottom:30px;
+color:#333;
+}
+
+/* SKILLS */
+.skills{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:15px;
+}
+
+.skill{
+padding:12px 25px;
+background:white;
+border-radius:30px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.skill:hover{
+transform:translateY(-5px);
+}
+
+/* PROJECTS */
+.projects{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+}
+
+.card{
+width:260px;
+padding:25px;
+background:rgba(255,255,255,0.85);
+border-radius:18px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+transition:0.35s;
+backdrop-filter:blur(6px);
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.03);
+}
+
+/* CONTACT */
+#contact p{
+margin:10px 0;
+font-size:16px;
+}
+
+/* FOOTER */
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
